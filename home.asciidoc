@@ -1,1 +1,2 @@
-*In Progress*: 'moving documentation from README.md to Wiki'. README.md should contain just the basic usage information, and link to the Wiki for more information.
+*In Progress*: _moving documentation from README.md to Wiki_. README.md should contain just the basic usage information, and link to the Wiki for more information.
+*TEST*: [$\alpha$]
